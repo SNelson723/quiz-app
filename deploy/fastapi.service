@@ -1,0 +1,17 @@
+[Unit]
+Description=Quiz App FastAPI
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/quiz-app/backend
+ExecStart=/home/ubuntu/quiz-app/backend/venv/bin/uvicorn main:app --host 127.0.0.1 --port 8001
+Restart=always
+RestartSec=3
+
+# Write logs to journald (view with: sudo journalctl -u quiz-app -f)
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
