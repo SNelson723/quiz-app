@@ -25,10 +25,10 @@ Frontend → S3 + CloudFront
 From the folder containing your .pem file (PowerShell on Windows):
 
 ```
-ssh -i stephen-key.pem ubuntu@YOUR-EC2-PUBLIC-IP
+ssh -i your-key.pem ubuntu@YOUR-EC2-PUBLIC-IP
 ```
 
-Type "yes" on the first connection prompt.
+Type "yes" => press Enter on the first connection prompt.
 
 ---
 
